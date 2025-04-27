@@ -1,6 +1,6 @@
 [Home](Home)
 
-1. Información[Información](Contact)
+1. [Información](Contact)
 
 
 
